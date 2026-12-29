@@ -1,0 +1,16 @@
+customer_id,name,EMAIL,gender,dob,location
+1001,john DOE,John.DOE@Gmail.Com,male,1990/05/12,london
+1002,sara kHAN,SARA.khan@GMAIL.com,F,12-06-1988,brighton
+1003,,tom@outlook.com,Male,,london
+1004,Anil Sharma,ANIL.sharma@yahoo.in,MALE,1989-03-17,brighton
+1005,Priya R,priya.r@hotmail.com,f,1993-11-23,london
+1006,Amit Patel,amit123@gmail.com,M,1992/08/19,oxfod
+1007,Meena Kumari,meena@rediffmail.com,female,1995-04-10,london
+1008,Rajesh,rajesh@yahoo.com,MALE,01-01-1990,brighton
+1009,Sophie,sophie@gmail,F,1991/02/02,oxford
+1010,Ali khan,ali.khan@aol.com,male,not available,cambridge
+1011,Ravi Kumar,ravi.k@inbox.com,M,1988-05-25,london
+1012,Anjali,anjali@@gmail.com,f,1992-10-12,harrow
+1013,Deepak,deepak@gmail.com,Male,1986/12/01,chelmsford
+1014,Neha,neha@.com,,1990-03-30,oxford
+1015,Karan Singh,karan@yahoo.co.in,MALE,1993-07-07,chelmsford
